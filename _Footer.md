@@ -1,1 +1,1 @@
-完整内容进入：fan-crossborder.com
+完整内容进入：fan-crossborder
